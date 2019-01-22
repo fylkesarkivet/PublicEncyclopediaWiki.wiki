@@ -48,6 +48,25 @@ A: All published articles are listed in the graph.
 
 A: Deleted articles will just disappear from the list.
 
+## Ontology
+
+The ontology contains a taxonomy in which the articles are ordered:
+
+```
+https://article-raw-data.fylkesarkivet.no/article-ontology
+```
+
+### Taxonomy
+
+Example:
+
+```
+:Accommodation a owl:Class;
+   rdfs:label "Accommodation"@en,
+              "Losji"@no;
+   rdfs:subClassOf :Building.
+```
+
 ## Parse RDF Turtle format
 
 In order to parse the [RDF Turtle format](https://www.w3.org/TR/turtle/), we recommend using [dotNetRDF](http://www.dotnetrdf.org/), a complete library for parsing, managing, querying and writing RDF. See their [documentation on GitHub](https://github.com/dotnetrdf/dotnetrdf/wiki) for examples on how to do this.
